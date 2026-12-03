@@ -23,9 +23,9 @@ const siteUrl = "https://www.thuliragam.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-    verification: {
-    google: "4rzNjNN_AvW2oC6hfsHt9VqvdBSXWb0E7qJqxnqV73s",
-  },
+   verification: {
+  google: "4rzNjNN_AvW2oC6hfsHt9VqvdBSXWb0E7qJqxnqV73s",
+},
 
   title: {
     default:
@@ -45,8 +45,6 @@ export const metadata: Metadata = {
     "Microgreen Varieties",
     "Microgreen Powder",
     "Fresh Healthy Greens",
-    "Natural Spices",
-    "Dehydrated Vegetables",
     "Plant Based Nutrition",
     "Healthy Food",
     "Superfoods",

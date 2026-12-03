@@ -20,19 +20,5 @@ export const PRODUCTS = [
     href: "/products/microgreens",
     image: "/images/microgreens.jpg",
   },
-  {
-    name: "Herbal Powders",
-    href: "/products/herbal-powders",
-    image: "/images/herbal-powder.jpg",
-  },
-  {
-    name: "Natural Spices",
-    href: "/products/natural-spices",
-    image: "/images/spices.jpg",
-  },
-  {
-    name: "Dehydrated Vegetables",
-    href: "/products/dehydrated-vegetables",
-    image: "/images/vegetables.jpg",
-  },
+  
 ];

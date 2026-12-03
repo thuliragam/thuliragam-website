@@ -27,7 +27,6 @@ const navItems = [
   { name: "About", href: "/#about" },
   { name: "Benefits", href: "/#benefits" },
   { name: "Blog", href: "/blog" },
-  { name: "Contact", href: "/#contact" },
 ];
 
 const productItems = [
@@ -108,19 +107,18 @@ export default function Header() {
 
       {/* MAIN NAVIGATION */}
       <div className="border-b border-[#E9E9DC] bg-[#FBFBF3]/95 backdrop-blur-md">
-        <div className="mx-auto flex h-[82px] max-w-[1400px] items-center justify-between px-5 sm:px-8 lg:px-10">
-
-          {/* LOGO */}
-          <Link href="/" className="shrink-0">
-            <Image
-              src="/images/thuliragam-logo.png"
-              alt="Thuliragam Logo"
-              width={180}
-              height={120}
-              priority
-              className="h-auto max-h-[72px] w-[115px] object-contain transition-transform duration-300 hover:scale-105 sm:w-[135px] lg:w-[155px]"
-            />
-          </Link>
+        <div className="mx-auto flex h-[120x] max-w-[1400px] items-center justify-between px-5 sm:px-8 lg:px-10">
+{/* LOGO */}
+<Link href="/" className="shrink-0 flex items-center">
+  <Image
+    src="/images/thuliragam-logo.png"
+    alt="Thuliragam Logo"
+    width={230}
+    height={150}
+    priority
+    className="h-[110px] w-[165px] object-contain"
+  />
+</Link>
 
           {/* DESKTOP NAVIGATION */}
           <nav className="hidden items-center gap-6 lg:gap-9 md:flex">

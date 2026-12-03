@@ -8,7 +8,7 @@ import {
   BookOpen,
   ArrowDown,
 } from "lucide-react";
-
+export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Thuliragam Blog | Grow Healthier Tomorrow",
   description:

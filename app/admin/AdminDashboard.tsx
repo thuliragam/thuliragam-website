@@ -4,7 +4,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase/client";
-
+export const dynamic = "force-dynamic";
 type Product = {
   id: number;
   name: string;
